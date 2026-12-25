@@ -1,0 +1,78 @@
+OK invite gate
+OK command addressing
+OK bind needs real group rights
+OK keyword normalization
+OK observe only and statistics
+OK confirmation required
+OK exempt admins channel senders and bots
+OK duplicate concurrent update
+OK media caption and edited message
+OK changing filters retains mode; stale menu rejected
+OK hidden links
+OK permissions lost mid-operation
+OK failed deletion observable
+OK flood threshold and album exclusion
+OK welcome and group isolation
+OK copy to observe with original welcome
+OK manual delete bound to requester and single use
+OK promoted target protected
+OK explicit timed mute
+OK cancel manual action
+OK shared group rules and revoked operator
+OK demotion pauses automation
+OK settings validate intervals and whitelist
+OK midnight time range China
+OK newcomer quiz plus join cleanup
+OK failed quiz and expiry restrict once
+OK white list and pause block punishments
+OK two challenges then mute third without new challenge
+OK no penalty on delete failure
+OK reply only once
+OK announcement idempotence and invalidation
+OK bulk all and clear, preserve group content
+OK curfew deletes regular but not admins and whitelist
+OK old warning cannot mute after pause and restart
+OK wrong answer to first warning immediately mutes
+OK no external translation calls
+OK sliding boundary excludes dormant and expired activity
+OK anti farming duplicates, cooldown and daily cap
+OK old member exempt and new member tracked
+OK all reset requires confirmation, notifications once and admin changes
+OK group scoped repeat ignores short phrases and no strikes
+OK owner access retains public registrations and respects deny
+OK photo caption and buttons after verification
+OK multi group instant confirmation sends once
+OK native permission backup, conflict and early restoration
+OK media reply and scheduled photo
+OK admin reply announcement must confirm
+OK per rule record only
+OK third entry request declined, ordinary requests untouched
+OK channel style paste including pipes, emoji and colors
+OK old text/media replies retained with buttons, new reply separate
+OK edit only one, contains switch, remove buttons, pause, delete
+OK account isolation, second group and quiz template
+OK temporary notice chooses template without changing defaults
+OK changing template preserves snapshots and deleting does not break sends
+OK forwarded command is inert, card confirmation and cancellation
+OK hidden forward cannot execute body, no name guesses
+OK verified handle, case folding, rename and cross group isolation
+OK reply shortcut private, stale card and admin target blocked
+OK multiple keywords same content and buttons, one response on mixed match
+OK member panel permanent mute and release without growth
+OK external partial mute retains media restrictions and expiry
+OK cancel and promotion during confirmation do not restrict
+OK bot auto mute lift cancels pending quiz without clearing strikes
+OK home list displays manual note and confirms lift
+OK external mute event and manual release, isolated by group
+OK upgrade seeds old logs then validates current mute status
+OK paginated listing and automatic reason
+OK reply pack exact match and preserve existing keywords
+OK Beijing 23:00 to 07:30, missing primary task, secondary recovers once
+OK old backup: failure to schedule tomorrow cannot block reopening
+OK write not reflected: no false notification, backup retained, retry
+OK open group menu heals expired legacy lock
+OK no backup never opens admin closed group
+OK already imported ID lookup uses actual sender, no third party
+OK no pack required, command addressed to self
+OK pauses and custom edits respected
+77 tests passed
